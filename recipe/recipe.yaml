@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-csvimport
-  version: '3.3'
+  version: "3.4"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: ad7cad94ce287360cc09dcf2c5c7910dc568ccbaef0ca828f0b8343b912a74bf
+  sha256: beed46dbcaa94e9e0d6aafefac329a7139d04f6deebc29bc462e38745b056b37
 
 build:
   number: 0
